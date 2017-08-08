@@ -1,0 +1,3 @@
+I don't own this. I just added the search bar and implemented it in javascript...that's it.
+oh yeah...to see it go here 
+https://shahd-s.github.io/WinjiGo-FAQQ.github.io/
